@@ -463,8 +463,7 @@ if (studentForm) {
 
         try {
 
-            const response = await fetch(
-                'https://eight-crews-shave.loca.lt',
+            const response = await fetch('http://localhost:8080/std/Pstddata',
                 {
                     method: 'POST',
 

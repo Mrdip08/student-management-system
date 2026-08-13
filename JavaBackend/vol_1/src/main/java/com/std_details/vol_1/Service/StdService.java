@@ -31,6 +31,4 @@ public void deleteStddata(int id) {
     rep.deleteById(id);
 }
 
-
-
 }

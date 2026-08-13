@@ -16,8 +16,9 @@ import org.springframework.web.bind.annotation.RestController;
 import com.std_details.vol_1.Service.StdService;
 import com.std_details.vol_1.StudentDetails.StdInfo;
 
+@CrossOrigin(origins = "http://localhost:3000")
 @RestController
-@CrossOrigin("https://stupid-grasshopper-6.loca.lt")
+@RequestMapping("/std")
 public class StdController {
 
     @Autowired
